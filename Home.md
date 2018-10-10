@@ -35,4 +35,5 @@
 * Trigger : Fonksiyonları invoke eden bir event. "HTTP", "Time" ve "MQ" olmak üzere 3 adet trigger vardır. 
 
 # Uygulama
-
+* Fission kullanmak için kubernetes cluster ihtiyacı vardır. https://github.com/fission/fission/releases/download/0.6.0/fission-cli-windows.exe
+* 
